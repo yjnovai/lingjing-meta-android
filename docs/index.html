@@ -135,7 +135,7 @@ section.pad{padding:60px 0 10px}
 .yaml-card .n{color:#0f7b37}
 
 /* 下载 */
-.dl-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;max-width:760px}
+.dl-grid{display:grid;grid-template-columns:minmax(0,480px);gap:16px}
 @media(max-width:620px){.dl-grid{grid-template-columns:1fr}}
 .dl-card{display:flex;flex-direction:column;background:var(--glass);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow);transition:transform .2s var(--ease),border-color .2s var(--ease),box-shadow .2s var(--ease)}
 .dl-card:hover{transform:translateY(-3px);border-color:var(--brand-line);box-shadow:var(--shadow-lg)}
@@ -149,7 +149,7 @@ section.pad{padding:60px 0 10px}
 .dl-meta dt{color:var(--text-3)}
 .dl-meta dd{margin:0;color:var(--text-2);font-family:var(--mono);font-size:11.5px;text-align:right;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .dl-card .btn{margin-top:auto;width:100%;padding:11px 12px;font-size:14px}
-.dl-foot{display:flex;flex-wrap:wrap;gap:14px 24px;justify-content:space-between;align-items:center;margin-top:18px;font-size:13px;color:var(--text-3);max-width:760px}
+.dl-foot{display:flex;flex-wrap:wrap;gap:14px 24px;justify-content:space-between;align-items:center;margin-top:18px;font-size:13px;color:var(--text-3);max-width:480px}
 .dl-foot a{color:var(--brand-deep);font-weight:600}
 .dl-foot a:hover{text-decoration:underline}
 .chip-tip{background:var(--brand-soft);border:1px solid var(--brand-line);border-radius:12px;padding:10px 14px;font-size:13px;color:var(--text-2)}
@@ -345,30 +345,21 @@ section.pad{padding:60px 0 10px}
   <div class="sec-head">
     <div class="eyebrow">下载</div>
     <h2>装上就能连。</h2>
-    <p>安装包为 arm64-v8a 单文件 APK，支持 Android 8.0 及以上。点按钮直接下最新正式版 v1.0.4。</p>
+    <p>目前只提供 Android 一个版本：arm64-v8a 单文件 APK，支持 Android 8.0 及以上。点按钮直接下载最新正式版 v1.0.4。</p>
   </div>
 
   <div class="dl-grid">
     <article class="dl-card">
-      <div class="dl-head"><span class="dl-ico"><img src="assets/app-icon.png" alt="" width="36" height="36"></span><div><h3>Android</h3><div class="sub">Android 8.0+ · arm64-v8a</div></div></div>
+      <div class="dl-head"><span class="dl-ico"><img src="assets/app-icon.png" alt="" width="36" height="36"></span><div><h3>Android</h3><div class="sub">当前唯一版本 · Android 8.0+ · arm64-v8a</div></div></div>
       <dl class="dl-meta">
+        <dt>平台</dt><dd>Android 8.0+</dd>
+        <dt>架构</dt><dd>arm64-v8a</dd>
         <dt>格式</dt><dd>.apk</dd>
         <dt>大小</dt><dd>34 MB</dd>
         <dt>版本</dt><dd>v1.0.4</dd>
         <dt>程序</dt><dd>lingjing-meta-android-arm64-v8a.apk</dd>
       </dl>
       <a class="btn btn-primary" href="https://github.com/yjnovai/lingjing-meta-android/releases/latest/download/lingjing-meta-android-arm64-v8a.apk">下载 Android 版</a>
-    </article>
-
-    <article class="dl-card">
-      <div class="dl-head"><span class="dl-ico"><img src="assets/app-icon.png" alt="" width="36" height="36"></span><div><h3>全部版本</h3><div class="sub">GitHub Releases · 版本记录</div></div></div>
-      <dl class="dl-meta">
-        <dt>来源</dt><dd>GitHub Releases</dd>
-        <dt>最新</dt><dd>v1.0.4</dd>
-        <dt>平台</dt><dd>Android · arm64-v8a</dd>
-        <dt>许可</dt><dd>GPL-3.0</dd>
-      </dl>
-      <a class="btn btn-ghost" href="https://github.com/yjnovai/lingjing-meta-android/releases" target="_blank" rel="noopener">查看全部版本</a>
     </article>
   </div>
 
