@@ -10,14 +10,15 @@
 
 - 最新正式版：<https://github.com/yjnovai/lingjing-meta-android/releases/latest/download/lingjing-meta-android-arm64-v8a.apk>
 - 全部版本：[Releases](https://github.com/yjnovai/lingjing-meta-android/releases)
-- 当前版本：v1.0.4
+- 当前版本：v1.0.6
 - 系统要求：Android 8.0 及以上，arm64-v8a
 - 安装包大小：约 34 MB
 
-安装包使用正式版签名。如果已安装调试版或旧版本且提示签名不一致，请先保存配置，卸载旧版本后再安装。
+**升级提醒**　v1.0.4 和调试版用户请先将订阅地址、配置文件保存到应用外，确认可以重新导入后再卸载旧版、安装新版。签名不同，无法直接覆盖安装。 v1.0.3 正式版可直接升级。
 
 ## 功能
 
+- **版本更新**：启动时自动检查新版本，可在「工具 → 关于聆境 Meta」关闭提醒或手动检查。
 - **配置导入**：支持 URL 订阅、粘贴 Clash YAML / Base64、批量节点分享链接、单节点 SOCKS5 手动填写，或从零开始创建；远程订阅可开启自动更新。
 - **代理与节点**：按策略组切换节点，支持标签页 / 列表视图、节点搜索、按延迟或名称排序、隐藏超时节点及延迟测速。
 - **规则分流**：规则 / 全局 / 直连三种出站模式，连接中切换立即下发内核；覆写规则可一键屏蔽 QUIC、STUN，并将 Apple / Microsoft / 局域网放行直连。
