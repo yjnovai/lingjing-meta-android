@@ -1,15 +1,15 @@
 {
-  "tag_name": "v1.0.11",
+  "tag_name": "v1.0.12",
   "draft": false,
   "prerelease": false,
-  "body": "## 本次更新\n\n- 切换仪表盘、代理、配置和工具时，新旧页面按方向滑动交接。优化连续点按、二级页面返回、下拉回弹和液态玻璃光感。\n- VPN 通知在右侧显示出口地区图标，正文保留连接状态、地区与出口 IP。地区暂时不可用时显示地球图标。\n- 配置页可扫码填入订阅地址，也能从「更多 → 显示二维码」分享或保存到相册。二维码含订阅凭据，请只向可信设备展示。\n- 选中配置时保留列表顺序和滚动位置。仪表盘内存和订阅流量进度支持动态展示，复制内网 IP 后显示反馈。\n- 检查更新增加官网备用入口，区分网络、版本信息和下载异常，保留后台下载与完整性校验。\n- 优化启动、页面恢复和资源占用。安装包约 24.6 MiB，较 v1.0.8 缩小约 35%。\n\n## 安装说明\n\n适用于 Android 8.0 及以上的 arm64-v8a 设备。已验证从 v1.0.8 正式版和 v1.0.10 同签名测试版覆盖安装。旧版检查更新失败时，可下载本页 APK 手动覆盖安装。首次连接可按系统提示允许通知。",
+  "body": "## 页面切换优化\n\n- 点击底部菜单即可显示目标页，取消整屏横移和切换前的截图等待。标题与内容采用更轻的短距离过渡。\n- 快速切换时缩短动效。按住后移开手指会平滑回到原页，底栏保持原位和玻璃质感。\n- 返回列表时保留滚动位置。配置页显示订阅用量时跳过不需要的 YAML 解析，减少代理页首次展示时的布局计算。\n\n## 安装说明\n\n支持 Android 8.0 及以上的 arm64-v8a 设备。可从 v1.0.11 正式版直接覆盖安装，也可在「工具 → 关于聆境 Meta → 检查更新」获取新版。",
   "assets": [
     {
       "name": "lingjing-meta-android-arm64-v8a.apk",
       "state": "uploaded",
       "size": 25752388,
-      "digest": "sha256:16379f028dec841b319db54394f8b74427164d0c889b14a1b695026e08eac996",
-      "browser_download_url": "https://github.com/yjnovai/lingjing-meta-android/releases/download/v1.0.11/lingjing-meta-android-arm64-v8a.apk"
+      "digest": "sha256:82289a276d0fd2b9cb6c42f30436e0dcda3eff6fd7945148054ac14f3e15af8e",
+      "browser_download_url": "https://github.com/yjnovai/lingjing-meta-android/releases/download/v1.0.12/lingjing-meta-android-arm64-v8a.apk"
     }
   ]
 }
