@@ -10,11 +10,11 @@
 
 - 最新正式版：<https://github.com/yjnovai/lingjing-meta-android/releases/latest/download/lingjing-meta-android-arm64-v8a.apk>
 - 全部版本：[Releases](https://github.com/yjnovai/lingjing-meta-android/releases)
-- 当前版本：v1.0.12
+- 当前版本：v1.0.13
 - 系统要求：Android 8.0 及以上，arm64-v8a
 - 安装包大小：约 24.6 MiB
 
-**升级提醒**　v1.0.4 和调试版用户请先将订阅地址、配置文件保存到应用外，确认可以重新导入后再卸载旧版、安装新版。签名不同，无法直接覆盖安装。 v1.0.3、v1.0.6、v1.0.7、v1.0.8 和 v1.0.11 正式版可直接覆盖升级。
+**升级提醒**　v1.0.4 和调试版用户请先将订阅地址、配置文件保存到应用外，确认可以重新导入后再卸载旧版、安装新版。签名不同，无法直接覆盖安装。 v1.0.3、v1.0.6、v1.0.7、v1.0.8、v1.0.11 和 v1.0.12 正式版可直接覆盖升级。
 
 ## 功能
 
