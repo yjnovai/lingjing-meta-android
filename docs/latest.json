@@ -1,15 +1,15 @@
 {
-  "tag_name": "v1.0.13",
+  "tag_name": "v1.0.14",
   "draft": false,
   "prerelease": false,
-  "body": "## 本次更新\n\n- 修复部分订阅节点因域名解析异常导致的测速超时。测速和 VPN 连接会使用配置中与节点域名匹配的直连 DoH 规则，没有匹配规则时沿用默认解析。\n- 修复在 Windows 上打包后部分图标无法显示的问题，统一安装包内的资源路径。\n\n## 安装说明\n\n支持 Android 8.0 及以上的 arm64-v8a 设备。可从 v1.0.12 正式版直接覆盖安装，也可在「工具 → 关于聆境 Meta → 检查更新」获取新版。",
+  "body": "## 启动页动画优化\n\n- 底部三根蓝色短杠现在独立循环，高亮从左到右再平滑返回。切换启动提示文字时，动画会继续播放。\n- 三根短杠单独绘制，减少首页加载时的停顿。进入首页或切到后台时停止动画，关闭系统动画后保持静止。\n\n本版保留 v1.0.13 对部分订阅节点测速超时和 Windows 打包后图标缺失的修复。\n\n## 安装说明\n\n支持 Android 8.0 及以上的 arm64-v8a 设备。可从 v1.0.12、v1.0.13 正式版直接覆盖安装，也可在「工具 → 关于聆境 Meta → 检查更新」获取新版。",
   "assets": [
     {
       "name": "lingjing-meta-android-arm64-v8a.apk",
       "state": "uploaded",
-      "size": 25768777,
-      "digest": "sha256:e7d22b7d74abc91e3a3b8d40e35bae763170201744414c3841b33c5bf4cae1f8",
-      "browser_download_url": "https://github.com/yjnovai/lingjing-meta-android/releases/download/v1.0.13/lingjing-meta-android-arm64-v8a.apk"
+      "size": 25768776,
+      "digest": "sha256:7871b0a532663c622f704f9dd0b2c50b1e21364f3fb6ba0c570ee87b3a4b91c7",
+      "browser_download_url": "https://github.com/yjnovai/lingjing-meta-android/releases/download/v1.0.14/lingjing-meta-android-arm64-v8a.apk"
     }
   ]
 }
