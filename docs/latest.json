@@ -1,15 +1,15 @@
 {
-  "tag_name": "v1.0.14",
+  "tag_name": "v1.0.15",
   "draft": false,
   "prerelease": false,
-  "body": "## 启动页动画优化\n\n- 底部三根蓝色短杠现在独立循环，高亮从左到右再平滑返回。切换启动提示文字时，动画会继续播放。\n- 三根短杠单独绘制，减少首页加载时的停顿。进入首页或切到后台时停止动画，关闭系统动画后保持静止。\n\n本版保留 v1.0.13 对部分订阅节点测速超时和 Windows 打包后图标缺失的修复。\n\n## 安装说明\n\n支持 Android 8.0 及以上的 arm64-v8a 设备。可从 v1.0.12、v1.0.13 正式版直接覆盖安装，也可在「工具 → 关于聆境 Meta → 检查更新」获取新版。",
+  "body": "## 平板底部导航\n\n- 手机和平板统一使用底部的「仪表盘、代理、配置、工具」四个入口。横屏或调整窗口宽度时，导航始终在底部。\n- 平板悬浮底栏居中显示，保留「主题与外观」里的悬浮和贴底两种样式。进入详情页时自动隐藏，返回后恢复。\n- 保留宽屏多列仪表盘，调整列表底部和提示消息的位置，避免遮住内容或导航按钮。\n\n## 配置与关于页\n\n- 点击更新时，订阅卡片上的刷新图标会旋转，更新过程中不会重复提交。\n- 更新失败时在底栏上方短暂显示原因，卡片位置保持不变，可以直接重试。\n- 精简关于页，字体说明移至「工具 → 免责声明 → 字体许可」。\n\n## 安装说明\n\n支持 Android 8.0 及以上的 arm64-v8a 设备。已验证从 v1.0.14 正式版直接覆盖升级，保留本地配置。也可以在「工具 → 关于聆境 Meta → 检查更新」获取新版。",
   "assets": [
     {
       "name": "lingjing-meta-android-arm64-v8a.apk",
       "state": "uploaded",
-      "size": 25768776,
-      "digest": "sha256:7871b0a532663c622f704f9dd0b2c50b1e21364f3fb6ba0c570ee87b3a4b91c7",
-      "browser_download_url": "https://github.com/yjnovai/lingjing-meta-android/releases/download/v1.0.14/lingjing-meta-android-arm64-v8a.apk"
+      "size": 25768777,
+      "digest": "sha256:80f9e5a942ec5d488f475c1263839722a7ac2075a0d0934b13d3265647efe316",
+      "browser_download_url": "https://github.com/yjnovai/lingjing-meta-android/releases/download/v1.0.15/lingjing-meta-android-arm64-v8a.apk"
     }
   ]
 }
